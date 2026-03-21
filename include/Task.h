@@ -7,8 +7,8 @@ private:
   bool completed;
 
 public:
-  Task() : id(0), description(""), completed(false) {}
-  ~Task() = default;
+  Task();
+  Task(int id, std::string description, bool completed = false);
 
   int getId() const
   {
