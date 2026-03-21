@@ -10,16 +10,15 @@ public:
   Task();
   Task(int id, std::string description, bool completed = false);
 
-  int getId() const
-  {
+  int getId() const {
     return id;
   }
-  std::string getDescription() const
-  {
+  std::string getDescription() const {
     return description;
   }
-  bool isCompleted() const
-  {
+  bool isCompleted() const {
     return completed;
   }
+  void markAsCompleted();
+  
 };
